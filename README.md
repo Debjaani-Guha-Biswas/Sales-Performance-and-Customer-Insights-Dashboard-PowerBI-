@@ -47,7 +47,8 @@ Key Visuals:
 
 Insights:
 •	Sales and profit show noticeable fluctuations across months.
-•	Peak sales and profit are observed towards the later months of the year, indicating seasonal demand patterns.<img width="569" height="318" alt="image" src="https://github.com/user-attachments/assets/2f31fd7d-e725-40f8-ba9e-8d85331a6a66" />
+•	Peak sales and profit are observed towards the later months of the year, indicating seasonal demand patterns.
+<img width="569" height="318" alt="image" src="https://github.com/user-attachments/assets/2f31fd7d-e725-40f8-ba9e-8d85331a6a66" />
 
 ________________________________________
 2️⃣ Product Analysis
@@ -62,6 +63,8 @@ Key Visuals:
 Insights:
 •	Technology contributes the highest share of profit.
 •	Certain sub-categories generate high sales but relatively lower profit, indicating potential pricing or cost optimization opportunities.
+<img width="596" height="336" alt="image" src="https://github.com/user-attachments/assets/625e6e33-3089-4541-b551-957a06fe6e34" />
+
 ________________________________________
 3️⃣ Customer Analysis
 
@@ -75,6 +78,9 @@ Key Visuals:
 Insights:
 •	A small group of customers contributes significantly to overall revenue.
 •	Some customers generate high sales but low profit margins, requiring closer review.
+
+<img width="595" height="331" alt="image" src="https://github.com/user-attachments/assets/280c36b5-6ffa-4fc3-883a-862170c9f704" />
+
 ________________________________________
 4️⃣ Regional Sales Analysis
 
@@ -87,3 +93,5 @@ Key Visuals:
 Key Insight:
 •	California and New York are the top-performing states, generating the highest sales.
 •	Certain regions show strong sales but comparatively lower profit, highlighting regional cost or pricing challenges.
+<img width="590" height="331" alt="image" src="https://github.com/user-attachments/assets/6cb69d7b-40d8-4576-976a-1c171be58c5a" />
+
