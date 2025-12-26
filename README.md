@@ -48,7 +48,8 @@ Key Visuals:
 Insights:
 •	Sales and profit show noticeable fluctuations across months.
 •	Peak sales and profit are observed towards the later months of the year, indicating seasonal demand patterns.
-<img width="569" height="318" alt="image" src="https://github.com/user-attachments/assets/2f31fd7d-e725-40f8-ba9e-8d85331a6a66" />
+<p>
+<img width="569" height="318" alt="image" src="https://github.com/user-attachments/assets/2f31fd7d-e725-40f8-ba9e-8d85331a6a66" /></p>
 
 ________________________________________
 2️⃣ Product Analysis
@@ -63,8 +64,8 @@ Key Visuals:
 Insights:
 •	Technology contributes the highest share of profit.
 •	Certain sub-categories generate high sales but relatively lower profit, indicating potential pricing or cost optimization opportunities.
-<img width="596" height="336" alt="image" src="https://github.com/user-attachments/assets/625e6e33-3089-4541-b551-957a06fe6e34" />
-
+<p><img width="596" height="336" alt="image" src="https://github.com/user-attachments/assets/625e6e33-3089-4541-b551-957a06fe6e34" />
+</p>
 ________________________________________
 3️⃣ Customer Analysis
 
